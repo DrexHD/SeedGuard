@@ -95,6 +95,7 @@ publishing {
 publishMods {
     file = jar.archiveFile
     type = STABLE
+    changelog = ""
 
     displayName = "SeedGuard ${project.mod_version}+${project.minecraft_version}"
     modLoaders.add("fabric")
